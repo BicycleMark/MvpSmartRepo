@@ -37,12 +37,24 @@ Claude Code requires an [Anthropic API key](https://console.anthropic.com/) or a
 
 ### 1. Use this template or clone
 
-```bash
-# Option A: Click "Use this template" on GitHub to create your own copy (recommended)
+**Option A: Use as template on GitHub (recommended)**
 
-# Option B: Clone the starter directly, then detach (see below)
+1. Go to https://github.com/BicycleMark/MvpSmartRepo
+2. Click **Use this template** > **Create a new repository**
+3. Name your repo, set visibility, click **Create repository**
+4. Clone your new repo:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+```
+
+**Option B: Clone directly, then detach**
+
+```bash
 git clone https://github.com/BicycleMark/MvpSmartRepo.git
 cd MvpSmartRepo
+# See "Detach & Adopt" below to re-point to your own repo
 ```
 
 ### 2. Customize CLAUDE.md
