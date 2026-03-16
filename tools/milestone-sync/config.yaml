@@ -1,0 +1,43 @@
+# ----------------------------------------------------------------------
+# SmartRepo Milestone Sync Configuration (GitHub)
+#
+# Edit the milestone numbers below to match your GitHub milestones.
+# Find milestone numbers at: Settings > Milestones, or via
+#   gh api repos/OWNER/REPO/milestones | jq '.[].number'
+# ----------------------------------------------------------------------
+
+# CALCULATION SCOPE
+# These milestones are included in velocity and projected completion.
+# Remaining hours are summed across ALL of these, so every dashboard
+# shows the SAME projected completion date.
+calculation_scope:
+  - number: 1    # TODO: Replace with your milestone number
+
+# MILESTONES TO SYNC
+# Dashboards for these milestones will be updated with AUTO sections.
+# Typically matches calculation_scope.
+sync_targets:
+  - number: 1    # TODO: Replace with your milestone number
+
+# VELOCITY ASSUMPTIONS
+projection:
+  hours_per_active_day: 8       # Average productive hours per work day
+  active_day_ratio: 0.35        # ~35% of calendar days are active work days
+
+# FOCUS TABLE
+focus:
+  max_items: 4                  # Max issues shown in Focus table
+
+# ESTIMATE CONVENTION
+# GitHub has no native time tracking. Estimates come from labels.
+# Format: "estimate:Xh" (e.g., "estimate:4h")
+estimates:
+  label_prefix: "estimate:"     # Label prefix for hour estimates
+  spend_prefix: "/spend "       # Comment prefix for time spent
+
+# DATE SYNC
+# Controls automatic date fields on milestones.
+# GitHub milestones only have a due_on date (no start date).
+dates:
+  enabled: true
+  overwrite_due: true           # Overwrite manually-set due dates

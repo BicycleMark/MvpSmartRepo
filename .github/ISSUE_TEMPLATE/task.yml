@@ -1,0 +1,59 @@
+name: Task
+description: Create a new task with estimate and acceptance criteria
+title: "[Task]: "
+labels: []
+body:
+  - type: dropdown
+    id: estimate
+    attributes:
+      label: Estimate
+      description: How many hours will this take?
+      options:
+        - 1h
+        - 2h
+        - 4h
+        - 8h
+        - 16h
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Start with a verb. 1-2 sentences describing the outcome.
+      placeholder: "Add user authentication via OAuth2..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Specific, testable criteria (use checkboxes)
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation
+      description: Brief notes on approach, key files to modify
+      placeholder: "Modify auth middleware in src/..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Related issues, design docs, external links
+      placeholder: |
+        - Design doc: `docs/designs/[component].md`
+        - Related issues: #N
+    validations:
+      required: false
