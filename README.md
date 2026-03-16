@@ -38,10 +38,10 @@ Claude Code requires an [Anthropic API key](https://console.anthropic.com/) or a
 ### 1. Use this template or clone
 
 ```bash
-# Option A: Click "Use this template" on GitHub to create your own copy
+# Option A: Click "Use this template" on GitHub to create your own copy (recommended)
 
-# Option B: Clone directly and re-point to your repo (see Detach below)
-git clone https://github.com/bicyclemark/MvpSmartRepo.git
+# Option B: Clone the starter directly, then detach (see below)
+git clone https://github.com/BicycleMark/MvpSmartRepo.git
 cd MvpSmartRepo
 ```
 
